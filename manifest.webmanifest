@@ -3,21 +3,21 @@
   "name": "BOBCAPS",
   "short_name": "BOBCAPS",
   "description": "BOBCAPS",
-  "start_url": "/com.in/",
-  "scope": "/com.in/",
+  "start_url": "/cn.in/",
+  "scope": "/cn.in/",
   "display": "browser",
   "orientation": "any",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "/com.in/icon-192.png",
+      "src": "/cn.in/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/com.in/icon-512.png",
+      "src": "/cn.in/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
